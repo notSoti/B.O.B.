@@ -103,6 +103,14 @@ export function createDiscord(env, interaction) {
 			return apiRequest(`/users/${userId}`);
 		},
 		/**
+		 * Fetches the public RPC application data for an application.
+		 * @param {string} applicationId The Discord application ID.
+		 * @returns {Promise<object>} The partial application object.
+		 */
+		getRpcApplication(applicationId) {
+			return apiRequest(`/applications/${applicationId}/rpc`);
+		},
+		/**
 		 * Lists the emojis owned by the application.
 		 * @returns {Promise<object[]>} The application's emoji objects.
 		 */
